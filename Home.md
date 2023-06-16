@@ -5,7 +5,7 @@ Twórcy: Arkadiusz Błasiak, Adam Krawczyk
 
 ### Opis
 Projekt będzie symulacją starcia pomiędzy dwoma armiami na planszy 2D obserwowanej z perspektywy lotu ptaka. Użytkownik będzie miał możliwość konfigurowania armii poprzez wybranie odpowiednich parametrów. Symulacja zakończy się w momencie, gdy liczebność jednej z armii spadnie do zera. Liczbę jednostek pozostałych przy życiu zarówno w jednej, jak i w drugiej armii użytkownik będzie mógł obserwować na bieżąco.
-Konfiguracja armii polega na wybraniu jej liczebności oraz liczby jej szeregów, do której osoba przyporządkować będzie mogła jedną z dostępnych jednostek. Symulacja będzie przebiegać w sposób turowy, gdzie każda jednostka będzie (jeśli to tylko możliwe) poruszać się oraz atakować. Statystyki starcia pokazywane będą na pasku statusu starcia.
+Konfiguracja armii polega na wybraniu liczby jej szeregów oraz kolumn, do których osoba przyporządkować będzie mogła jedne z dostępnych jednostek. Symulacja będzie przebiegać w sposób turowy, gdzie każda jednostka będzie (jeśli to tylko możliwe) poruszać się i/oraz atakować. Statystyki starcia pokazywane będą na pasku statusu starcia.
 
 ### Wykorzystanie elementów programowania obiektowego
 1.	Klasy
@@ -32,5 +32,5 @@ Typ tablicy jest zdefiniowany dla klasy Jednostki, po której dziedziczą poszcz
 
 W projekcie został zaimplementowany interfejs ParametryJednostek, który to zawiera najważniejsze informacje jakie musi posiadać każda jednostka.
 
-### Diagram Klas
-![DiagramKlas](https://github.com/Manamo101/Symulator-pola-bitwy/assets/122313886/129e4091-4d55-491a-8304-e5b6c97e2e1a)
+## [Pełna dokumentacja kodu](https://htmlpreview.github.io/?https://github.com/Manamo101/Symulator-pola-bitwy/blob/documetation/Dokumentacja-html/org/example/package-summary.html)
+
