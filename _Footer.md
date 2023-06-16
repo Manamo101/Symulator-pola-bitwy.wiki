@@ -1,0 +1,1 @@
+[Następna strona ->](https://github.com/Manamo101/Symulator-pola-bitwy/blob/main/DiagramKlas.png)
