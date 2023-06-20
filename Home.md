@@ -10,7 +10,7 @@ Konfiguracja armii polega na wybraniu liczby jej szeregów oraz kolumn, do któr
 ### Wykorzystanie elementów programowania obiektowego
 1.	Klasy
 
-Projekt zawiera 6 klas w tym klasę abstrakcyjną oraz Klasę typu enum.
+Projekt zawiera 10 klas w tym klasę abstrakcyjną oraz Klasę typu enum.
 
 2.	Dziedziczenie
 
