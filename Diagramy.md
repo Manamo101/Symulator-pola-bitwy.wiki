@@ -1,7 +1,7 @@
 ### Karty CRC
 ![Karty CRC](https://github.com/Manamo101/Symulator-pola-bitwy/assets/133435087/e3b6f5dd-8f34-4d52-b7a0-5931eeb645bc)
 ### Diagram Klas
-![DiagramKlas](https://github.com/Manamo101/Symulator-pola-bitwy/assets/122313886/e66d3e76-339c-493e-9cb0-45644176fd1a)
+![DiagramKlas](https://github.com/Manamo101/Symulator-pola-bitwy/assets/122313886/d33e9968-fe4c-46d5-8df6-fb6897af4304)
 ### Diagram Obiektów
 ![Diagram obiektów](https://github.com/Manamo101/Symulator-pola-bitwy/assets/133435087/51acee71-def7-4716-8863-6e90f53c968a)
 ### Diagram Aktywności
@@ -12,4 +12,3 @@
 ![Diagram Sekwencji](https://github.com/Manamo101/Symulator-pola-bitwy/assets/133435087/77c422a1-d5f4-4f36-8bca-cc63c84757e6)
 ### Diagram Przypadku Użycia
 ![DiagramPrzypadkuUżycia](https://github.com/Manamo101/Symulator-pola-bitwy/assets/133435087/538d17a1-d036-4720-b4d3-a9b83ec2ee04)
-
